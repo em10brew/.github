@@ -13,9 +13,4 @@ camera for good.
 - **[em10-plugins](https://github.com/em10brew/em10-plugins)**: the eight plugins.
 - **[em10-exploit](https://github.com/em10brew/em10-exploit)**: getting code running, and recovery.
 
-Some things don't work yet: focus stepping, Wi-Fi upload, and the no-flash entry
-on an E-M10. If you have one of these cameras, try something and tell me what
-happens, in the [mu-43 thread](https://www.mu-43.com/threads/modified-firmware-looking-for-users.99804/)
-or Discussions.
-
 GPL-3.0. Not affiliated with OM System or Olympus.
