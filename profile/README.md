@@ -10,7 +10,7 @@ camera for good.
 
 - **[em10-fw](https://github.com/em10brew/em10-fw)**: research notes, tools, and the emulator.
 - **[em10-loader](https://github.com/em10brew/em10-loader)**: the plugin loader and SDK.
-- **[em10-plugins](https://github.com/em10brew/em10-plugins)**: the eight plugins.
+- **[em10-plugins](https://github.com/em10brew/em10-plugins)**: the eleven plugins.
 - **[em10-toolchain](https://github.com/em10brew/em10-toolchain)**: the C compiler for the camera.
 - **[em10-exploit](https://github.com/em10brew/em10-exploit)**: getting code running, and recovery.
 
