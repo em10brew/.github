@@ -4,9 +4,7 @@ Homebrew for the Olympus OM-D E-M10 Mark I. A loader that runs plugins off the S
 card, the plugins, an emulator that boots the stock firmware on a PC, and notes
 on how the camera works.
 
-The guide is at **[em10.adabit.org](https://em10.adabit.org)**. Read the recovery
-page before you flash anything, because overwriting the boot region can brick the
-camera for good.
+The guide is at **[em10.adabit.org](https://em10.adabit.org)**.
 
 - **[em10-fw](https://github.com/em10brew/em10-fw)**: research notes, tools, and the emulator.
 - **[em10-loader](https://github.com/em10brew/em10-loader)**: the plugin loader and SDK.
